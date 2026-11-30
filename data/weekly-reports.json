@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "privacy": "public",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "weeklyReports": [
     {
       "id": "published-2026-10-05",
@@ -4973,6 +4973,383 @@
           "task": "anomaly"
         }
       ]
+    },
+    {
+      "id": "weekly-2026-11-30",
+      "date": "2026-11-30",
+      "comparedDate": "2026-11-23",
+      "retrievedAt": "2026-11-30T09:14:30.000Z",
+      "label": "自动周报 · 2026-11-30",
+      "classification": "public",
+      "source": {
+        "url": "https://app.ahrefs.com/site-explorer",
+        "note": "Ahrefs Site Explorer 同次复核：DE / adaptive / monthly，DPJ /de/ prefix，其余 subdomains。估算月Google自然搜索流量，不等于Web Analytics真实访客。Traffic Value USD（API cents/100）。Top 10 由于本轮关键词明细接口配额耗尽无法完整复核，明确保留 null；不借用旧周数值。DR/RD本次未重新采集，保留 null。Top Pages与关键词明细仅在本次文字报告中讨论，不公开原始明细。",
+        "coverage": "固定7站域级汇总；本次两期快照 2026-11-23、2026-11-30。Web Analytics 私密实际访客不包含在此公开报告。",
+        "requests": [
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "furniwell.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "furniwell.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "songmics.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "songmics.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "flexispot.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "flexispot.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "desktronic.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "desktronic.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "https://www.dpj-workspace.com/de/",
+              "mode": "prefix",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "https://www.dpj-workspace.com/de/",
+              "mode": "prefix",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "yaasa.com",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "yaasa.com",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "ergotopia.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-23",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          },
+          {
+            "tool": "site-explorer-metrics",
+            "params": {
+              "target": "ergotopia.de",
+              "mode": "subdomains",
+              "country": "DE",
+              "date": "2026-11-30",
+              "traffic_mode": "adaptive",
+              "volume_mode": "monthly"
+            }
+          }
+        ]
+      },
+      "rows": [
+        {
+          "target": "furniwell.de",
+          "name": "Furniwell",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 1077,
+          "previousTraffic": 1274,
+          "keywords": 170,
+          "previousKeywords": 178,
+          "top3": 69,
+          "previousTop3": 73,
+          "top10": null,
+          "previousTop10": null,
+          "value": 1295.06,
+          "previousValue": 1338.75,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 286,
+          "previousPaidTraffic": 282,
+          "paidKeywords": 16,
+          "previousPaidKeywords": 17
+        },
+        {
+          "target": "songmics.de",
+          "name": "SONGMICS",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 14150,
+          "previousTraffic": 14140,
+          "keywords": 371,
+          "previousKeywords": 358,
+          "top3": 166,
+          "previousTop3": 164,
+          "top10": null,
+          "previousTop10": null,
+          "value": 3635.33,
+          "previousValue": 3683.84,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 2287,
+          "previousPaidTraffic": 667,
+          "paidKeywords": 34,
+          "previousPaidKeywords": 29
+        },
+        {
+          "target": "flexispot.de",
+          "name": "FlexiSpot",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 101553,
+          "previousTraffic": 94016,
+          "keywords": 1070,
+          "previousKeywords": 1108,
+          "top3": 525,
+          "previousTop3": 538,
+          "top10": null,
+          "previousTop10": null,
+          "value": 73666.58,
+          "previousValue": 68212.3,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 112013,
+          "previousPaidTraffic": 97607,
+          "paidKeywords": 1875,
+          "previousPaidKeywords": 1730
+        },
+        {
+          "target": "desktronic.de",
+          "name": "Desktronic",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 71885,
+          "previousTraffic": 72605,
+          "keywords": 446,
+          "previousKeywords": 440,
+          "top3": 262,
+          "previousTop3": 261,
+          "top10": null,
+          "previousTop10": null,
+          "value": 98236.63,
+          "previousValue": 100019.4,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 56004,
+          "previousPaidTraffic": 34408,
+          "paidKeywords": 489,
+          "previousPaidKeywords": 376
+        },
+        {
+          "target": "dpj-workspace.com/de/",
+          "name": "DPJ /de/",
+          "country": "de",
+          "mode": "prefix",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 1443,
+          "previousTraffic": 1593,
+          "keywords": 233,
+          "previousKeywords": 242,
+          "top3": 65,
+          "previousTop3": 71,
+          "top10": null,
+          "previousTop10": null,
+          "value": 899.07,
+          "previousValue": 997.95,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 6980,
+          "previousPaidTraffic": 5611,
+          "paidKeywords": 259,
+          "previousPaidKeywords": 260
+        },
+        {
+          "target": "yaasa.com",
+          "name": "Yaasa",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 3363,
+          "previousTraffic": 3822,
+          "keywords": 311,
+          "previousKeywords": 330,
+          "top3": 171,
+          "previousTop3": 188,
+          "top10": null,
+          "previousTop10": null,
+          "value": 2876.28,
+          "previousValue": 3021.79,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 224,
+          "previousPaidTraffic": 224,
+          "paidKeywords": 31,
+          "previousPaidKeywords": 30
+        },
+        {
+          "target": "ergotopia.de",
+          "name": "Ergotopia",
+          "country": "de",
+          "mode": "subdomains",
+          "trafficMode": "adaptive",
+          "volumeMode": "monthly",
+          "traffic": 36388,
+          "previousTraffic": 37347,
+          "keywords": 3570,
+          "previousKeywords": 3657,
+          "top3": 1787,
+          "previousTop3": 1807,
+          "top10": null,
+          "previousTop10": null,
+          "value": 27823.93,
+          "previousValue": 27992.85,
+          "dr": null,
+          "rd": null,
+          "paidTraffic": 11462,
+          "previousPaidTraffic": 8603,
+          "paidKeywords": 191,
+          "previousPaidKeywords": 183
+        }
+      ],
+      "actions": [
+        {
+          "priority": "P0",
+          "title": "140×70规格页与非品牌流量",
+          "body": "Furniwell SEO估算月流量下降15.5%，关键词数170（-8），Top 3为69（-4）；140×70页面核心词约第6名，先以GSC按查询与页面验证真实点击、展示及排名，不因估算波动直接改URL。",
+          "task": "size-mapping"
+        },
+        {
+          "priority": "P0",
+          "title": "升降桌主Collection竞争",
+          "body": "Desktronic主分类估算流量22380→24783，但核心词 höhenverstellbarer schreibtisch 第1→第3，存在多关键词贡献分化。优化Furniwell集合页尺寸入口、购买指南、FAQ与产品内链。",
+          "task": "collection"
+        },
+        {
+          "priority": "P1",
+          "title": "Schreibtischgestell主题集群",
+          "body": "Desktronic桌架分类3119→3750，核心词保持第1；加强桌架/桌板/理线配件内部链接、适配尺寸和参数。",
+          "task": "gestell"
+        },
+        {
+          "priority": "P1",
+          "title": "人体工学办公椅商业词",
+          "body": "Ergotopia办公椅商业页6886→7938，ergonomischer bürostuhl 第3→第1；FlexiSpot办公椅页9105→9641，但主要词排名第2→第3。复核Furniwell办公椅分类搜索意图与产品比较。",
+          "task": "chairs"
+        },
+        {
+          "priority": "P1",
+          "title": "120×60与100×60规格页",
+          "body": "Furniwell 120×60产品页28→39，核心词维持第2；Yaasa 100×60分类216→284，核心词维持第1。加强现有规格页面精准内链，避免重复创建竞争URL。",
+          "task": "size-mapping"
+        },
+        {
+          "priority": "P2",
+          "title": "品牌与估算异常分解",
+          "body": "FlexiSpot首页55924→63233，增量7309，接近全站增量7537；不可将其解释为非品牌SEO增长。Eckschreibtische 2837→1312，同时核心词排名第4→第3且搜索量估算大变，应逐词核查。",
+          "task": "technical"
+        }
+      ]
     }
   ],
   "flexispotSnapshots": [
@@ -5311,8 +5688,8 @@
   "weeklyAutomation": {
     "state": "enabled",
     "schedule": "每周一 09:00",
-    "timezone": "Asia/Shanghai",
-    "lastSuccessAt": "2026-11-23T09:34:46.466Z",
-    "lastReportId": "weekly-2026-11-23"
+    "timezone": "Europe/Berlin",
+    "lastSuccessAt": "2026-11-30T09:14:30.000Z",
+    "lastReportId": "weekly-2026-11-30"
   }
 }
