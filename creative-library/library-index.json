@@ -1,53 +1,69 @@
 {
-  "schemaVersion": "1.1",
-  "indexName": "Creative Intelligence Studio Unified Creative Index",
+  "schemaVersion": "2.0",
+  "indexName": "Creative Intelligence Studio · Pet-first Unified Index",
   "updatedAt": "2026-12-29",
   "sourceRepository": "inesfang/furniwell-seo-dashboard",
   "sourceOfTruth": "This manifest registers reference metadata and links. Original media remains at its source URL or existing repository path.",
   "categoryTaxonomy": [
     {
+      "id": "cat-litter",
+      "label": "猫砂盆",
+      "aliases": [
+        "automatic litter box",
+        "self-cleaning litter box",
+        "Katzentoilette",
+        "Katzenklo"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "pet-home",
+      "label": "宠物家居",
+      "aliases": [
+        "cat furniture",
+        "cat tree",
+        "pet bed",
+        "pet home"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "pet-air",
+      "label": "宠物空气与气味管理",
+      "aliases": [
+        "pet air purifier",
+        "odor control",
+        "air purifier"
+      ],
+      "status": "active"
+    },
+    {
       "id": "makeup-vanity",
       "label": "化妆桌 / 梳妆台",
       "aliases": [
         "vanity",
-        "makeup desk",
-        "dressing table",
-        "梳妆台"
+        "dressing table"
       ],
-      "enabled": true
-    },
-    {
-      "id": "cat-litter",
-      "label": "猫砂盆",
-      "aliases": [
-        "litter box",
-        "automatic litter box",
-        "self-cleaning litter box"
-      ],
-      "enabled": true
+      "status": "archive-cross-category"
     },
     {
       "id": "desk",
       "label": "桌类",
       "aliases": [
         "standing desk",
-        "computer desk",
-        "office desk",
-        "gaming desk",
-        "桌子",
-        "升降桌"
+        "computer desk"
       ],
-      "enabled": true
+      "status": "archive-cross-category"
     },
     {
       "id": "promotion",
       "label": "促销视觉",
       "aliases": [
-        "Black Friday",
         "sale",
-        "promotion"
+        "promotion",
+        "Black Friday"
       ],
-      "enabled": true
+      "status": "cross-category"
     }
   ],
   "platformTaxonomy": [
@@ -66,30 +82,56 @@
     "social-performance",
     "creator-ugc",
     "commerce-signal",
-    "creative-knowledge"
+    "creative-knowledge",
+    "first-party-product-proof"
   ],
   "evidenceTaxonomy": {
-    "high_engagement": "公开播放或互动指标较高，不代表转化高",
+    "high_engagement": "公开播放或互动表现，不代表转化",
     "purchase_intent_proxy": "商品链接、商品标签、联盟链接、评论索取链接或 Shop CTA，不代表已产生订单",
     "commerce_signal": "商品级销售或店铺数据，不得归因到单条视频",
-    "conversion_verified": "需要单条素材可核验的订单、GMV、CVR 或平台归因数据"
+    "conversion_verified": "仅当存在可核验的单条素材订单、GMV、CVR或平台归因报告时使用",
+    "first_party_product_proof": "KuzmoTec对应SKU官方图、说明书、实拍或真实App界面"
   },
   "selectionPolicy": {
-    "relevanceGate": "先按品类、平台、创意任务筛选；跨品类只允许迁移创意方法，不迁移产品功能与结构",
+    "relevanceGate": "KuzmoTec宠物品类优先。桌类/化妆桌只作跨品类叙事方法参考，不得进入宠物产品结构或卖点证据。",
     "weightedScore": {
-      "categoryAndTaskRelevance": 0.25,
-      "purchaseEvidence": 0.25,
+      "productCategoryFit": 0.25,
       "creativeTransferability": 0.2,
-      "publicEngagement": 0.15,
-      "novelty": 0.15
+      "evidenceQuality": 0.2,
+      "novelty": 0.2,
+      "engagementOrCommerceSignal": 0.15
     },
-    "explorationRate": 0.3,
+    "explorationRate": 0.35,
     "diversityConstraints": [
-      "同一批次避免相同场景/机位/叙事组合",
-      "同一创作者或同一原始视频避免连续重复",
-      "近期已使用素材降低推荐概率"
+      "每批方案至少覆盖3种不同叙事家族；同批不得重复相同开场结构。",
+      "每两条方案至少改变4个指纹维度：Hook、叙事、场景、镜头、主体关系、证明方式、节奏、情绪、CTA。",
+      "近10次使用过的创意指纹降权；近3次同一开场/场景/叙事家族禁止重复，除非用户明确要求复刻。",
+      "同一条视频内保持场景、猫咪身份、光线与产品连续；多样性在不同方案之间实现，不在单条视频里乱换空间。",
+      "竞品素材只迁移创意方法；产品功能、结构、容量、App、传感器、安全声明不得迁移。"
     ],
-    "evidenceGuardrail": "缺少可核验单条转化数据时不得标记 conversion_verified；播放、点赞、收藏不能替代转化指标"
+    "similarityPolicy": {
+      "weightedJaccardThreshold": 0.42,
+      "hardDuplicateThreshold": 0.68,
+      "dimensions": [
+        "hookFamily",
+        "narrativeFamily",
+        "sceneFamily",
+        "cameraFamily",
+        "proofFamily",
+        "talentRelation",
+        "pacingFamily",
+        "emotionFamily",
+        "productRole",
+        "ctaFamily"
+      ]
+    },
+    "recommendationMix": {
+      "evidenceLed": 0.35,
+      "problemLed": 0.25,
+      "creatorStory": 0.2,
+      "exploratory": 0.2
+    },
+    "evidenceGuardrail": "互动数据不是转化；商品级销售不可归因单条视频；没有单条订单/GMV/CVR/平台归因数据不标 conversion_verified。"
   },
   "assets": [
     {
@@ -115,7 +157,9 @@
       "quality": 72,
       "novelty": 65,
       "sourceUrl": "https://pictame.com/en/discover/hashtag/makeup-vanity-setup",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "VAN-SOC-002",
@@ -140,7 +184,9 @@
       "quality": 70,
       "novelty": 68,
       "sourceUrl": "https://pictame.com/en/discover/hashtag/makeup-vanity-setup",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "VAN-SOC-003",
@@ -169,7 +215,9 @@
       "quality": 88,
       "novelty": 82,
       "sourceUrl": "https://overshot.io/video/7716982907130154273",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "VAN-SOC-004",
@@ -196,7 +244,9 @@
       "quality": 83,
       "novelty": 76,
       "sourceUrl": "https://www.youtube.com/watch?v=6WHcUnDUssM",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "VAN-SOC-005",
@@ -221,7 +271,9 @@
       "quality": 86,
       "novelty": 78,
       "sourceUrl": "https://www.youtube.com/watch?v=-QJ_3NMEs-s",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "LIT-SOC-001",
@@ -243,7 +295,9 @@
       "quality": 80,
       "novelty": 84,
       "sourceUrl": "https://mostly.so/library/creators/peepoobot",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "LIT-SOC-002",
@@ -266,7 +320,9 @@
       "quality": 86,
       "novelty": 80,
       "sourceUrl": "https://mostly.so/library/brands/litter-robot",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "LIT-SOC-003",
@@ -290,7 +346,9 @@
       "quality": 84,
       "novelty": 72,
       "sourceUrl": "https://hashiq.io/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "LIT-SOC-004",
@@ -314,7 +372,9 @@
       "quality": 85,
       "novelty": 79,
       "sourceUrl": "https://hashiq.io/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "LIT-SOC-005",
@@ -341,7 +401,9 @@
       "quality": 78,
       "novelty": 55,
       "sourceUrl": "https://hashiq.io/zh/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "LIT-SOC-006",
@@ -370,7 +432,9 @@
       "quality": 82,
       "novelty": 75,
       "sourceUrl": "https://overshot.io/video/7679874056379813133",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "active",
+      "recommendationEligible": true
     },
     {
       "id": "DSK-SOC-001",
@@ -397,7 +461,9 @@
       "quality": 88,
       "novelty": 80,
       "sourceUrl": "https://ttanon.com/discover/desk-aesthetic-makeover",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "DSK-SOC-002",
@@ -425,7 +491,9 @@
       "quality": 90,
       "novelty": 82,
       "sourceUrl": "https://overshot.io/video/7636248861903768846",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "DSK-SOC-003",
@@ -453,7 +521,9 @@
       "quality": 87,
       "novelty": 80,
       "sourceUrl": "https://overshot.io/video/7527891154549951774",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "DSK-SOC-004",
@@ -479,7 +549,9 @@
       "quality": 84,
       "novelty": 78,
       "sourceUrl": "https://overshot.io/video/7696189731570273558",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "DSK-SOC-005",
@@ -508,7 +580,9 @@
       "quality": 76,
       "novelty": 74,
       "sourceUrl": "https://ttanon.com/discover/desk-aesthetic-makeover",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
     },
     {
       "id": "DSK-SOC-006",
@@ -537,13 +611,310 @@
       "quality": 80,
       "novelty": 76,
       "sourceUrl": "https://ttanon.com/discover/office-desk",
-      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md",
+      "status": "archive-cross-category",
+      "recommendationEligible": false
+    },
+    {
+      "id": "LIT-SOC-007",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "YouTube",
+      "creator": "mmeowmmia",
+      "format": "first-use reaction + long-term update",
+      "publishedAt": "2023-12-06",
+      "metrics": {
+        "views": 36652,
+        "likes": 724
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "视频描述含商品链接与优惠码；不能视为订单归因",
+      "scene": "猫咪首次接触开放式自动猫砂盆",
+      "angle": "猫咪反应 + 开箱 + 组装 + 使用测试 + 8个月后更新",
+      "composition": "猫咪反应开场→开箱安装→猫咪试用→App/安全/清洁→长期使用补充",
+      "marketingAngle": "猫是否愿意使用以及长期体验",
+      "quality": 86,
+      "novelty": 81,
+      "sourceUrl": "https://www.youtube.com/watch?v=jVqTuohpPBA",
+      "notes": "2023年案例，长期使用更新属于创作者描述；仅借鉴内容结构，不迁移Neakasa功能。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-SOC-008",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "YouTube",
+      "market": "Germany",
+      "creator": "Apollo und Cosmo",
+      "format": "two-cat honest review / multi-cat use case",
+      "publishedAt": "2026-05-19",
+      "metrics": {
+        "views": 59051,
+        "likes": 1000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "视频描述提供品牌与Amazon购买入口、折扣码；未提供订单归因",
+      "scene": "德国多猫家庭真实测试",
+      "angle": "双猫家庭实际体验与疑问",
+      "composition": "真实问题提问→两只猫使用→功能展示→日常体验总结",
+      "marketingAngle": "多猫家庭的使用管理与购买顾虑",
+      "quality": 90,
+      "novelty": 88,
+      "sourceUrl": "https://www.youtube.com/watch?v=W3H-5zQazbU",
+      "notes": "Petlibro Luma竞品案例；不可把其识猫、容量、App等功能套用到KuzmoTec。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-SOC-009",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "TikTok",
+      "creator": "@thelexibunch",
+      "format": "monthly deep-clean tutorial",
+      "metrics": {
+        "views": 3300000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "scene": "自动猫砂盆月度维护",
+      "angle": "教程 / 长期维护",
+      "composition": "清洁前准备→手套与擦拭→清洁步骤→完成状态",
+      "marketingAngle": "真实维护流程与购买前预期管理",
+      "quality": 91,
+      "novelty": 86,
+      "sourceUrl": "https://mostly.so/library/creators/thelexibunch",
+      "notes": "Mostly第三方页面记录约3.3M播放；属于Litter-Robot相关创作者内容，需回到TikTok原帖复核。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-SOC-010",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "TikTok",
+      "creator": "@thelexibunch",
+      "format": "cleaning with gloves and wipe",
+      "metrics": {
+        "views": 2300000
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "自动猫砂盆清洁保养",
+      "angle": "手部细节教程",
+      "composition": "手套、抹布、局部表面、清洁后状态",
+      "marketingAngle": "打破自动猫砂盆无需维护的误解",
+      "quality": 89,
+      "novelty": 84,
+      "sourceUrl": "https://mostly.so/library/creators/thelexibunch",
+      "notes": "第三方创作者档案显示约2.3M播放；非KuzmoTec产品证据。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-AD-001",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "brand": "Litter-Robot by Whisker",
+      "format": "static pain-point ad",
+      "metrics": {
+        "runDaysReported": 86,
+        "firstShown": "2026-07-28",
+        "snapshotDate": "2026-10-23"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "家庭清洁痛点",
+      "angle": "停止每日铲砂",
+      "composition": "静态商品广告+简短利益点+Shop now",
+      "marketingAngle": "把家务痛点转成清晰的升级理由",
+      "quality": 80,
+      "novelty": 48,
+      "sourceUrl": "https://www.sprites.ai/litter-robot-by-whisker-ads/ad/2108829933403320",
+      "notes": "第三方整理的Meta Ad Library记录；广告持续时间是观察事实，不代表已验证转化。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-AD-002",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "brand": "Litter-Robot by Whisker",
+      "format": "video social-proof meme",
+      "metrics": {
+        "runDaysReported": 108,
+        "firstShown": "2026-06-18",
+        "snapshotDate": "2026-10-05"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "宠物主人情绪与社群",
+      "angle": "宠物主人夸赞产品的幽默模因",
+      "composition": "社群梗开场→产品品牌识别→Shop now",
+      "marketingAngle": "把用户热情转为轻松社交证明",
+      "quality": 77,
+      "novelty": 73,
+      "sourceUrl": "https://www.sprites.ai/litter-robot-by-whisker-ads/ad/961596853371445",
+      "notes": "第三方Meta广告档案；不是可验证的真实用户评论合集。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-AD-003",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "brand": "Litter-Robot by Whisker",
+      "format": "carousel product launch",
+      "metrics": {
+        "runDaysReported": 67,
+        "firstShown": "2026-07-29",
+        "snapshotDate": "2026-10-05"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "新品发布",
+      "angle": "新品升级与产品家族",
+      "composition": "轮播分解新品信息",
+      "marketingAngle": "将复杂升级拆成逐卡信息",
+      "quality": 78,
+      "novelty": 61,
+      "sourceUrl": "https://www.sprites.ai/litter-robot-by-whisker-ads/ad/3647116735454521",
+      "notes": "第三方Meta广告档案；仅参考轮播信息组织。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-AD-004",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "brand": "Litter-Robot by Whisker",
+      "format": "odor problem static ad",
+      "metrics": {
+        "runDaysReported": 164,
+        "firstShown": "2026-04-23",
+        "snapshotDate": "2026-10-05"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "家庭气味顾虑",
+      "angle": "异味问题开场",
+      "composition": "问题标题→清洁机制利益点→CTA",
+      "marketingAngle": "先提出气味顾虑，再解释产品能提供的帮助",
+      "quality": 79,
+      "novelty": 52,
+      "sourceUrl": "https://www.sprites.ai/litter-robot-by-whisker-ads/ad/1421558529772009",
+      "notes": "竞品声称的气味控制效果不得移植到KuzmoTec。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-AD-005",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "brand": "Boxiecat",
+      "format": "video litter compatibility education",
+      "metrics": {
+        "runDaysReported": 62,
+        "firstShown": "2026-07-20",
+        "lastSeen": "2026-09-20"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "猫砂耗材与机器维护",
+      "angle": "传感器堵塞/结团猫砂适配问题",
+      "composition": "问题钩子→猫砂/机器关系解释→产品解决方案",
+      "marketingAngle": "耗材教育与使用问题解释",
+      "quality": 82,
+      "novelty": 78,
+      "sourceUrl": "https://trycrush.ai/ad-library/ad/1346789380324066",
+      "notes": "广告主销售猫砂耗材，不是猫砂盆广告；可借鉴配套耗材教育，不得照搬性能主张。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-SOC-011",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "TikTok",
+      "creator": "@Spongecake_Mocha_Donut",
+      "format": "creator product mention / household use",
+      "metrics": {
+        "views": 272300,
+        "likes": 17200,
+        "comments": 446
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "第三方页面标记为使用/演示及商品关联；无订单归因",
+      "scene": "多宠家庭生活方式",
+      "angle": "宠物日常 + 产品自然植入",
+      "composition": "猫咪与家庭生活片段→产品出现→简短使用感受",
+      "marketingAngle": "自然融入宠物日常，不做硬广式参数堆叠",
+      "quality": 83,
+      "novelty": 77,
+      "sourceUrl": "https://www.pineapro.com/creators/?creator=spongecake-mocha-donut",
+      "notes": "第三方页面记录的Whisker Litter-Robot 5相关视频快照；原帖需复核。",
+      "status": "active",
+      "recommendationEligible": true
+    },
+    {
+      "id": "LIT-SOC-012",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "TikTok",
+      "creator": "@moonlitterbox",
+      "format": "8-second before-after / soft sell",
+      "publishedAt": "2026-08-30",
+      "metrics": {
+        "views": 1100000,
+        "likes": 14400,
+        "comments": 238,
+        "shares": 3100
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "scene": "猫砂清洁与使用前后",
+      "angle": "超短前后对比",
+      "composition": "清洁前状态→清洁后结果→轻量产品说明",
+      "marketingAngle": "用可见结果快速表达便利性",
+      "quality": 85,
+      "novelty": 82,
+      "sourceUrl": "https://overshot.io/video/7679874056379813133",
+      "notes": "第三方分析页记录；其所涉产品是手动清洁类，不要误认为自动猫砂盆功能演示。",
+      "status": "active",
+      "recommendationEligible": true
     }
   ],
   "ingestionNotes": [
-    "本批社媒案例来自 2026-12-29 研究文件；数据来自公开页面或第三方分析快照。",
-    "第三方页面提供的互动指标需按采集日期复核；部分链接是发现页/聚合页，不保证永久指向单条原始内容。",
-    "所有案例暂时不标记 conversion_verified。",
-    "后续每次新增社媒素材，先写入研究文件，再增加带唯一 ID 的 assets 记录；保留原始来源与采集日期。"
-  ]
+    "2026-12-29版本升级为宠物优先索引。化妆桌和桌类素材保留为跨品类创意方法档案，不参与KuzmoTec宠物产品的默认推荐。",
+    "新增的社媒案例与广告案例来自公开页面或第三方监测页面；需复核原帖、观察日期和指标口径。第三方播放快照不能当作平台后台数据。",
+    "所有新增案例均未标记 conversion_verified；商品级销售数据不归因到单条视频。",
+    "每个新素材须有唯一ID、原始来源、采集日期/观察日期、平台、品牌/创作者、创意家族、证据等级和迁移边界。",
+    "创意多样性采用多维指纹和历史冷却机制；推荐时先按当前SKU能力过滤，再做素材家族混搭。"
+  ],
+  "assetCount": 28
 }
