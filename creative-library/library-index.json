@@ -1,0 +1,549 @@
+{
+  "schemaVersion": "1.1",
+  "indexName": "Creative Intelligence Studio Unified Creative Index",
+  "updatedAt": "2026-12-29",
+  "sourceRepository": "inesfang/furniwell-seo-dashboard",
+  "sourceOfTruth": "This manifest registers reference metadata and links. Original media remains at its source URL or existing repository path.",
+  "categoryTaxonomy": [
+    {
+      "id": "makeup-vanity",
+      "label": "化妆桌 / 梳妆台",
+      "aliases": [
+        "vanity",
+        "makeup desk",
+        "dressing table",
+        "梳妆台"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cat-litter",
+      "label": "猫砂盆",
+      "aliases": [
+        "litter box",
+        "automatic litter box",
+        "self-cleaning litter box"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "desk",
+      "label": "桌类",
+      "aliases": [
+        "standing desk",
+        "computer desk",
+        "office desk",
+        "gaming desk",
+        "桌子",
+        "升降桌"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "promotion",
+      "label": "促销视觉",
+      "aliases": [
+        "Black Friday",
+        "sale",
+        "promotion"
+      ],
+      "enabled": true
+    }
+  ],
+  "platformTaxonomy": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts",
+    "YouTube",
+    "Meta",
+    "Google",
+    "Cross-platform"
+  ],
+  "layerTaxonomy": [
+    "competitor-ad",
+    "promotion-reference",
+    "video-still",
+    "social-performance",
+    "creator-ugc",
+    "commerce-signal",
+    "creative-knowledge"
+  ],
+  "evidenceTaxonomy": {
+    "high_engagement": "公开播放或互动指标较高，不代表转化高",
+    "purchase_intent_proxy": "商品链接、商品标签、联盟链接、评论索取链接或 Shop CTA，不代表已产生订单",
+    "commerce_signal": "商品级销售或店铺数据，不得归因到单条视频",
+    "conversion_verified": "需要单条素材可核验的订单、GMV、CVR 或平台归因数据"
+  },
+  "selectionPolicy": {
+    "relevanceGate": "先按品类、平台、创意任务筛选；跨品类只允许迁移创意方法，不迁移产品功能与结构",
+    "weightedScore": {
+      "categoryAndTaskRelevance": 0.25,
+      "purchaseEvidence": 0.25,
+      "creativeTransferability": 0.2,
+      "publicEngagement": 0.15,
+      "novelty": 0.15
+    },
+    "explorationRate": 0.3,
+    "diversityConstraints": [
+      "同一批次避免相同场景/机位/叙事组合",
+      "同一创作者或同一原始视频避免连续重复",
+      "近期已使用素材降低推荐概率"
+    ],
+    "evidenceGuardrail": "缺少可核验单条转化数据时不得标记 conversion_verified；播放、点赞、收藏不能替代转化指标"
+  },
+  "assets": [
+    {
+      "id": "VAN-SOC-001",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "Instagram Reels",
+      "creator": "@hazel._finds",
+      "format": "vanity setup / product recommendation",
+      "metrics": {
+        "views": 2000000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Bio 商品链接或评论 VANITY 索取链接（第三方页面描述）",
+      "scene": "梳妆台布置",
+      "angle": "痛点开场 + 结果展示",
+      "lighting": "生活方式",
+      "composition": "从需求/混乱状态切入，再展示梳妆台解决方案",
+      "marketingAngle": "收纳与梳妆空间升级",
+      "quality": 72,
+      "novelty": 65,
+      "sourceUrl": "https://pictame.com/en/discover/hashtag/makeup-vanity-setup",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "VAN-SOC-002",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "Instagram Reels",
+      "creator": "@studymoofin",
+      "format": "set up my vanity with me / series",
+      "metrics": {
+        "views": 370600
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "评论 VANITY 索取链接（第三方页面描述）",
+      "scene": "梳妆台组装与整理",
+      "angle": "系列化过程",
+      "lighting": "生活方式",
+      "composition": "先搭建家具，再逐步收纳化妆品",
+      "marketingAngle": "从空桌到完整梳妆区",
+      "quality": 70,
+      "novelty": 68,
+      "sourceUrl": "https://pictame.com/en/discover/hashtag/makeup-vanity-setup",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "VAN-SOC-003",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@amberreenie",
+      "format": "silent UGC / vanity reorganization ASMR",
+      "publishedAt": "2026-12-08",
+      "metrics": {
+        "views": 382400,
+        "likes": 58100,
+        "comments": 81,
+        "shares": 2300,
+        "engagementRateReported": 0.16,
+        "outlierMultipleReported": 55.8
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "梳妆台重新整理",
+      "angle": "ASMR 前后变化",
+      "lighting": "自然生活光",
+      "composition": "初始桌面→清洁→逐层整理抽屉→最终全景",
+      "marketingAngle": "收纳满足感",
+      "quality": 88,
+      "novelty": 82,
+      "sourceUrl": "https://overshot.io/video/7716982907130154273",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "VAN-SOC-004",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "YouTube",
+      "creator": "Kenna Marie",
+      "format": "vanity makeover / build / decorate / tour",
+      "publishedAt": "2026-03-31",
+      "metrics": {
+        "views": 143886,
+        "likes": 4900
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "视频描述区有商品链接及 affiliate/storefront 信息",
+      "scene": "卧室梳妆区改造",
+      "angle": "完整改造过程",
+      "lighting": "生活方式",
+      "composition": "旧梳妆区→灵感→选购→组装→装饰→收纳→tour",
+      "marketingAngle": "空间改造与产品植入",
+      "quality": 83,
+      "novelty": 76,
+      "sourceUrl": "https://www.youtube.com/watch?v=6WHcUnDUssM",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "VAN-SOC-005",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "YouTube Shorts",
+      "creator": "@valiabeaut",
+      "format": "set up my vanity with me",
+      "publishedAt": "2026-07-05",
+      "metrics": {
+        "views": 1370577,
+        "likes": 42000
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "卧室梳妆区",
+      "angle": "Pinterest-inspired makeover",
+      "lighting": "明亮生活方式",
+      "composition": "布置过程 + 收纳 + 最终空间展示",
+      "marketingAngle": "美学与实用收纳",
+      "quality": 86,
+      "novelty": 78,
+      "sourceUrl": "https://www.youtube.com/watch?v=-QJ_3NMEs-s",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-001",
+      "category": "cat-litter",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@peepoobot",
+      "format": "cat POV / humorous skit",
+      "metrics": {
+        "views": 51000000
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "猫咪反应与家庭环境",
+      "angle": "猫咪 POV / 轻剧情",
+      "composition": "猫咪反应 + 主人旁白",
+      "marketingAngle": "娱乐性引入宠物用品",
+      "quality": 80,
+      "novelty": 84,
+      "sourceUrl": "https://mostly.so/library/creators/peepoobot",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-002",
+      "category": "cat-litter",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@lindseykuzmin",
+      "format": "cat first-use / testimonial reaction",
+      "metrics": {
+        "views": 12000000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "scene": "猫咪首次接触产品",
+      "angle": "真实反应",
+      "composition": "猫咪自然探索 + 主人观察",
+      "marketingAngle": "降低猫咪是否接受新猫砂盆的顾虑",
+      "quality": 86,
+      "novelty": 80,
+      "sourceUrl": "https://mostly.so/library/brands/litter-robot",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-003",
+      "category": "cat-litter",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@Colton",
+      "format": "problem-first UGC + product demo + CTA",
+      "metrics": {
+        "views": 380000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "TikTok Shop CTA；无单条订单归因",
+      "scene": "家庭猫砂清洁场景",
+      "angle": "每日铲屎痛点",
+      "composition": "问题→产品演示→功能说明→CTA",
+      "marketingAngle": "减少日常清理负担",
+      "quality": 84,
+      "novelty": 72,
+      "sourceUrl": "https://hashiq.io/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-004",
+      "category": "cat-litter",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@Monty",
+      "format": "question hook / cat-size test / demo",
+      "metrics": {
+        "views": 364000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "商品关联与 CTA；无单条订单归因",
+      "scene": "猫咪与猫砂盆同框",
+      "angle": "适配疑问 / 问题钩子",
+      "composition": "问题→猫咪体型/空间证据→演示",
+      "marketingAngle": "回应尺寸与适配顾虑",
+      "quality": 85,
+      "novelty": 79,
+      "sourceUrl": "https://hashiq.io/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-005",
+      "category": "cat-litter",
+      "layer": "commerce-signal",
+      "platform": "TikTok Shop",
+      "creator": "PetPivot product-level snapshot",
+      "format": "product commerce signal",
+      "metrics": {
+        "productSalesReported": 59532,
+        "videoViewsReported": 9400000,
+        "videosReported": 219,
+        "creatorsReported": 62,
+        "ratingReported": 4.5,
+        "reviewsReported": 7079
+      },
+      "evidence": [
+        "commerce_signal"
+      ],
+      "scene": "商品级带货生态",
+      "angle": "多达人覆盖",
+      "composition": "商品级销售与视频覆盖，不作为单条视频归因",
+      "marketingAngle": "用于识别值得进一步拆解的商品与达人生态",
+      "quality": 78,
+      "novelty": 55,
+      "sourceUrl": "https://hashiq.io/zh/shop/p/petpivot-autoscooper-12-lite-open-top-automatic-self-cleanin-1732277424593932739",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "LIT-SOC-006",
+      "category": "cat-litter",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@moonlitterbox",
+      "format": "before / after + soft sell",
+      "publishedAt": "2026-08-30",
+      "metrics": {
+        "views": 1100000,
+        "likes": 14400,
+        "comments": 238,
+        "shares": 3100,
+        "engagementRateReported": 0.016,
+        "outlierMultipleReported": 18.9
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "scene": "猫砂清洁过程",
+      "angle": "超短前后对比",
+      "composition": "8秒清洁便利性对比",
+      "marketingAngle": "快速问题解决",
+      "quality": 82,
+      "novelty": 75,
+      "sourceUrl": "https://overshot.io/video/7679874056379813133",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-001",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@leahwilson.14",
+      "format": "decorate my desk with me / ASMR makeover",
+      "publishedAt": "2026-10-16",
+      "metrics": {
+        "views": 897000,
+        "likes": 85000,
+        "comments": 410,
+        "shares": 3800,
+        "saves": 8500
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "桌面布置与改造",
+      "angle": "ASMR 过程型",
+      "composition": "逐步布置→最终 setup reveal",
+      "marketingAngle": "桌面美学与空间升级",
+      "quality": 88,
+      "novelty": 80,
+      "sourceUrl": "https://ttanon.com/discover/desk-aesthetic-makeover",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-002",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@techtoktrev",
+      "format": "direct question hook / desk setup",
+      "publishedAt": "2026-05-05",
+      "metrics": {
+        "views": 2000000,
+        "likes": 254700,
+        "comments": 1300,
+        "shares": 12000,
+        "engagementRateReported": 0.13,
+        "outlierMultipleReported": 157
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "完整桌面工作区",
+      "angle": "提问钩子",
+      "composition": "直接提问→工作区展示→评论互动",
+      "marketingAngle": "通过互动收集用户偏好",
+      "quality": 90,
+      "novelty": 82,
+      "sourceUrl": "https://overshot.io/video/7636248861903768846",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-003",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@seth.techs",
+      "format": "problem-first / cable clutter before-after",
+      "publishedAt": "2025-07-17",
+      "metrics": {
+        "views": 798800,
+        "likes": 48200,
+        "comments": 959,
+        "shares": 1000,
+        "engagementRateReported": 0.063,
+        "outlierMultipleReported": 395
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "杂乱桌面到整洁桌面",
+      "angle": "强前后对比",
+      "composition": "线材混乱→桌面拥挤→整理后的清爽桌面",
+      "marketingAngle": "桌面整理升级",
+      "quality": 87,
+      "novelty": 80,
+      "sourceUrl": "https://overshot.io/video/7527891154549951774",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-004",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@sandboxxmode",
+      "format": "silent UGC / gaming setup refresh",
+      "publishedAt": "2026-10-13",
+      "metrics": {
+        "views": 438600,
+        "likes": 21800,
+        "comments": 162,
+        "shares": 3300
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "游戏桌面改造",
+      "angle": "静音 UGC / 快速改造",
+      "composition": "先展示改造结果，再回放布置过程",
+      "marketingAngle": "桌类与周边组合叙事",
+      "quality": 84,
+      "novelty": 78,
+      "sourceUrl": "https://overshot.io/video/7696189731570273558",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-005",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@emilyfromkansassss",
+      "format": "standing desk recommendation / lifestyle mention",
+      "publishedAt": "2026-12-13",
+      "metrics": {
+        "views": 58400,
+        "likes": 2900,
+        "comments": 32,
+        "shares": 189,
+        "saves": 771
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "文案提及商品链接；无订单或 GMV 数据",
+      "scene": "家庭办公空间",
+      "angle": "审美与功能结合",
+      "composition": "10秒内快速展示产品价值",
+      "marketingAngle": "升降桌生活方式推荐",
+      "quality": 76,
+      "novelty": 74,
+      "sourceUrl": "https://ttanon.com/discover/desk-aesthetic-makeover",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    },
+    {
+      "id": "DSK-SOC-006",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "creator": "@blake.wesley",
+      "format": "desk hack / long-term use review",
+      "publishedAt": "2026-10-07",
+      "metrics": {
+        "views": 96300,
+        "likes": 1700,
+        "comments": 57,
+        "shares": 407,
+        "saves": 947
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "评论 DESK 索取组件清单；无订单归因",
+      "scene": "桌面组件与长期使用",
+      "angle": "长期体验 / Q&A",
+      "composition": "使用数月后的体验 + 组件清单",
+      "marketingAngle": "回应购买前疑问",
+      "quality": 80,
+      "novelty": 76,
+      "sourceUrl": "https://ttanon.com/discover/office-desk",
+      "researchFile": "creative-library/social-performance-research/2026-12-29-social-creative-scan.md"
+    }
+  ],
+  "ingestionNotes": [
+    "本批社媒案例来自 2026-12-29 研究文件；数据来自公开页面或第三方分析快照。",
+    "第三方页面提供的互动指标需按采集日期复核；部分链接是发现页/聚合页，不保证永久指向单条原始内容。",
+    "所有案例暂时不标记 conversion_verified。",
+    "后续每次新增社媒素材，先写入研究文件，再增加带唯一 ID 的 assets 记录；保留原始来源与采集日期。"
+  ]
+}
