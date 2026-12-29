@@ -25,9 +25,11 @@ Each concept must carry:
 - ctaFamily: shop now, learn more, comment question, save/share utility, compare options, no hard CTA
 
 ## Similarity scoring and hard rules
-Weighted similarity: hook 15%, narrative 15%, scene 10%, camera 10%, proof 15%, talent relation 10%, pacing 10%, emotion 5%, product role 5%, CTA 5%.
-- Same-batch weighted similarity must be below 0.42 for every pair where feasible.
-- Similarity >=0.68 is a duplicate: rewrite the concept, do not merely change wording or camera angle.
+Planning uses a 10-dimension weighted fingerprint: hook 15%, narrative 15%, scene 10%, camera 10%, proof 15%, talent relation 10%, pacing 10%, emotion 5%, product role 5%, CTA 5%. This is a strategic review score, not the current automated checker's output.
+
+The current `check_creative_diversity` tool evaluates eight categorical fields: `scene`, `angle`, `lighting`, `people`, `color`, `composition`, `marketingAngle`, and `motion`. It reports a conflict when at least half of these dimensions are exactly the same. Pass each plan with those exact keys; custom keys such as `hookFamily` or `narrativeFamily` alone are not recognized by the checker.
+- Automated checker: keep every pair below 50% exact field matches; inspect any reported conflict and rewrite the concept.
+- Manual 10D review: target weighted similarity below 0.42; similarity >=0.68 is a duplicate. This manual score must not be reported as if the tool calculated it.
 - Adjacent concepts must differ in at least 4 of 10 dimensions.
 - For 5 concepts: at least 4 hook families, 4 narrative families, 3 scene families, 3 proof families, and 3 talent relations.
 - At least 2/5 concepts should not show automatic cleaning movement.
