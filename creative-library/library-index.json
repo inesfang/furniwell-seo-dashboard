@@ -1,69 +1,46 @@
 {
-  "schemaVersion": "2.0",
-  "indexName": "Creative Intelligence Studio · Pet-first Unified Index",
+  "schemaVersion": "2.1",
+  "indexName": "Creative Intelligence Studio · Three Stable Categories",
   "updatedAt": "2026-12-29",
   "sourceRepository": "inesfang/furniwell-seo-dashboard",
   "sourceOfTruth": "This manifest registers reference metadata and links. Original media remains at its source URL or existing repository path.",
   "categoryTaxonomy": [
     {
-      "id": "cat-litter",
-      "label": "猫砂盆",
-      "aliases": [
-        "automatic litter box",
-        "self-cleaning litter box",
-        "Katzentoilette",
-        "Katzenklo"
-      ],
-      "status": "active"
-    },
-    {
-      "id": "pet-home",
-      "label": "宠物家居",
-      "aliases": [
-        "cat furniture",
-        "cat tree",
-        "pet bed",
-        "pet home"
-      ],
-      "status": "active"
-    },
-    {
-      "id": "pet-air",
-      "label": "宠物空气与气味管理",
-      "aliases": [
-        "pet air purifier",
-        "odor control",
-        "air purifier"
-      ],
-      "status": "active"
-    },
-    {
       "id": "makeup-vanity",
       "label": "化妆桌 / 梳妆台",
       "aliases": [
-        "vanity",
-        "dressing table"
+        "makeup vanity",
+        "dressing table",
+        "Schminktisch",
+        "vanity mirror",
+        "makeup storage"
       ],
-      "status": "archive-cross-category"
+      "status": "active"
+    },
+    {
+      "id": "cat-litter",
+      "label": "猫砂盆",
+      "aliases": [
+        "Katzentoilette",
+        "Katzenklo",
+        "automatic litter box",
+        "self-cleaning litter box",
+        "cat litter cleaning"
+      ],
+      "status": "active"
     },
     {
       "id": "desk",
       "label": "桌类",
       "aliases": [
+        "Schreibtisch",
         "standing desk",
-        "computer desk"
+        "computer desk",
+        "office desk",
+        "gaming desk",
+        "study desk"
       ],
-      "status": "archive-cross-category"
-    },
-    {
-      "id": "promotion",
-      "label": "促销视觉",
-      "aliases": [
-        "sale",
-        "promotion",
-        "Black Friday"
-      ],
-      "status": "cross-category"
+      "status": "active"
     }
   ],
   "platformTaxonomy": [
@@ -93,45 +70,23 @@
     "first_party_product_proof": "KuzmoTec对应SKU官方图、说明书、实拍或真实App界面"
   },
   "selectionPolicy": {
-    "relevanceGate": "KuzmoTec宠物品类优先。桌类/化妆桌只作跨品类叙事方法参考，不得进入宠物产品结构或卖点证据。",
+    "relevanceGate": "按三个稳定品类独立检索和推荐：makeup-vanity、cat-litter、desk。禁止将任务默认缩窄到KuzmoTec、单一品牌或当前SKU。",
     "weightedScore": {
-      "productCategoryFit": 0.25,
-      "creativeTransferability": 0.2,
+      "categoryFit": 0.25,
       "evidenceQuality": 0.2,
+      "creativeTransferability": 0.2,
       "novelty": 0.2,
       "engagementOrCommerceSignal": 0.15
     },
     "explorationRate": 0.35,
     "diversityConstraints": [
-      "每批方案至少覆盖3种不同叙事家族；同批不得重复相同开场结构。",
-      "每两条方案至少改变4个指纹维度：Hook、叙事、场景、镜头、主体关系、证明方式、节奏、情绪、CTA。",
-      "近10次使用过的创意指纹降权；近3次同一开场/场景/叙事家族禁止重复，除非用户明确要求复刻。",
-      "同一条视频内保持场景、猫咪身份、光线与产品连续；多样性在不同方案之间实现，不在单条视频里乱换空间。",
-      "竞品素材只迁移创意方法；产品功能、结构、容量、App、传感器、安全声明不得迁移。"
+      "每批候选需跨品牌、创作者、平台和叙事家族",
+      "优先新增案例，先检查来源URL与素材ID去重",
+      "近3次已使用的Hook/场景/叙事组合降低推荐权重",
+      "同一品类内覆盖UGC、竞品广告、社媒高互动、商业信号和视觉参考",
+      "跨品类只迁移叙事、Hook、镜头、节奏和构图，不迁移产品功能、结构或性能声明"
     ],
-    "similarityPolicy": {
-      "weightedJaccardThreshold": 0.42,
-      "hardDuplicateThreshold": 0.68,
-      "dimensions": [
-        "hookFamily",
-        "narrativeFamily",
-        "sceneFamily",
-        "cameraFamily",
-        "proofFamily",
-        "talentRelation",
-        "pacingFamily",
-        "emotionFamily",
-        "productRole",
-        "ctaFamily"
-      ]
-    },
-    "recommendationMix": {
-      "evidenceLed": 0.35,
-      "problemLed": 0.25,
-      "creatorStory": 0.2,
-      "exploratory": 0.2
-    },
-    "evidenceGuardrail": "互动数据不是转化；商品级销售不可归因单条视频；没有单条订单/GMV/CVR/平台归因数据不标 conversion_verified。"
+    "evidenceGuardrail": "公开互动不等于转化；商品级销量不可归因单条素材；conversion_verified必须有素材级订单、GMV、CVR或平台归因数据。"
   },
   "assets": [
     {
@@ -907,6 +862,310 @@
       "notes": "第三方分析页记录；其所涉产品是手动清洁类，不要误认为自动猫砂盆功能演示。",
       "status": "active",
       "recommendationEligible": true
+    },
+    {
+      "id": "VAN-SOC-006",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@emilymxnita",
+      "format": "dream vanity reveal / storefront-linked",
+      "publishedAt": "2026-12-07",
+      "durationSeconds": 24,
+      "metrics": {
+        "views": 498000,
+        "likes": 58000,
+        "comments": 200,
+        "shares": 5100,
+        "saves": 15000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Creator says items are linked in LTK/storefront; no attributed order data",
+      "scene": "bedroom vanity corner",
+      "angle": "dream vanity reveal",
+      "composition": "finished setup as payoff with linked product list",
+      "marketingAngle": "aspirational vanity + shoppable product curation",
+      "quality": 86,
+      "novelty": 77,
+      "sourceUrl": "https://ttanon.com/discover/bedroom-vanity-ideas",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party TikTok discovery page snapshot; original TikTok post should be rechecked."
+    },
+    {
+      "id": "VAN-SOC-007",
+      "category": "makeup-vanity",
+      "layer": "creator-ugc",
+      "platform": "Instagram Reels",
+      "market": "Germany-language",
+      "creator": "@easyinterieur",
+      "format": "IKEA DIY vanity build / sponsored tool integration",
+      "metrics": {
+        "views": 1300000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Sponsored content; explicit build materials and audience comment prompt; no sales attribution",
+      "scene": "DIY bedroom furniture build",
+      "angle": "personal gift / DIY challenge",
+      "composition": "need → components → assembly → finished vanity → ask audience what to add",
+      "marketingAngle": "DIY transformation with transparent parts list",
+      "quality": 90,
+      "novelty": 86,
+      "sourceUrl": "https://pictame.com/en/discover/hashtag/ikea-makeup-vanity-hack",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party Reel aggregator reports 1.3M views; verify original post metrics."
+    },
+    {
+      "id": "VAN-SOC-008",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "Instagram Reels",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@apardimerve",
+      "format": "IKEA vanity storage hack / before-after",
+      "metrics": {
+        "views": 6400000
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "bedroom storage makeover",
+      "angle": "need more storage",
+      "composition": "storage problem → IKEA components → chic functional makeup table reveal",
+      "marketingAngle": "high-capacity storage through modular furniture",
+      "quality": 92,
+      "novelty": 88,
+      "sourceUrl": "https://pictame.com/en/discover/hashtag/ikea-makeup-vanity-hack",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party Reel aggregator reports 6.4M views; historical/high-performing example, not necessarily recent."
+    },
+    {
+      "id": "VAN-SOC-009",
+      "category": "makeup-vanity",
+      "layer": "social-performance",
+      "platform": "Instagram Reels",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@itsjustfmae",
+      "format": "makeup vanity restock ASMR / comment-to-link",
+      "metrics": {
+        "views": 142400
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Comment MAKEUP VANITY for LTK link; no attributed orders",
+      "scene": "makeup drawer restock",
+      "angle": "satisfying restock ASMR",
+      "composition": "drawer organization → product placement → finished organized drawers",
+      "marketingAngle": "organization satisfaction + shoppable links",
+      "quality": 84,
+      "novelty": 78,
+      "sourceUrl": "https://pictame.com/en/discover/hashtag/ikea-makeup-vanity-review-and-tutorial",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party Reel aggregator metric snapshot."
+    },
+    {
+      "id": "DSK-SOC-007",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@zep.tech",
+      "format": "endgame desk setup reveal",
+      "publishedAt": "2026-12-21",
+      "durationSeconds": 15,
+      "metrics": {
+        "views": 10000,
+        "likes": 2400,
+        "comments": 82,
+        "shares": 101,
+        "saves": 372
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "minimal home desk setup",
+      "angle": "final setup reveal",
+      "composition": "short visual tour of complete desk setup",
+      "marketingAngle": "aspirational setup identity",
+      "quality": 75,
+      "novelty": 82,
+      "sourceUrl": "https://ttanon.com/discover/desk-setup",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party TikTok discovery snapshot."
+    },
+    {
+      "id": "DSK-SOC-008",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@karkosetup",
+      "format": "gaming desk reveal + cable management question",
+      "publishedAt": "2026-12-27",
+      "durationSeconds": 7,
+      "metrics": {
+        "views": 6900,
+        "likes": 496,
+        "comments": 23,
+        "shares": 11,
+        "saves": 24
+      },
+      "evidence": [
+        "high_engagement"
+      ],
+      "scene": "gaming desk setup",
+      "angle": "new PC reveal / audience question",
+      "composition": "new PC reveal then ask viewers to share cable-management solutions",
+      "marketingAngle": "comment-led community participation",
+      "quality": 70,
+      "novelty": 83,
+      "sourceUrl": "https://ttanon.com/discover/desk-setup",
+      "observedAt": "2026-12-29",
+      "notes": "Recent but modest absolute reach; use as emerging format signal, not a proven winner."
+    },
+    {
+      "id": "DSK-SOC-009",
+      "category": "desk",
+      "layer": "social-performance",
+      "platform": "TikTok",
+      "market": "Global; German relevance not confirmed",
+      "creator": "@scorpiorisingmedia",
+      "format": "annual desk favourites roundup / linked products",
+      "publishedAt": "2026-12-18",
+      "durationSeconds": 87,
+      "metrics": {
+        "views": 306000,
+        "likes": 37000,
+        "comments": 89,
+        "shares": 1700,
+        "saves": 14000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Creator says featured items are linked in bio; no attributed sales",
+      "scene": "creator home office",
+      "angle": "year-end favourites",
+      "composition": "roundup of products that earned a place in desk setup + answer questions",
+      "marketingAngle": "curated shortlist with product links",
+      "quality": 89,
+      "novelty": 85,
+      "sourceUrl": "https://ttanon.com/discover/desk-office-decor-ideas",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party TikTok discovery snapshot."
+    },
+    {
+      "id": "DSK-SOC-010",
+      "category": "desk",
+      "layer": "creator-ugc",
+      "platform": "Instagram Reels",
+      "market": "Germany",
+      "creator": "@degi_builds",
+      "format": "FlexiSpot Germany sponsored standing desk setup",
+      "publishedAt": "2026-11-27",
+      "metrics": {},
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Sponsored creator post; no public per-post sales data found",
+      "scene": "creator workspace",
+      "angle": "new standing desk setup",
+      "composition": "creator setup upgrade and product integration",
+      "marketingAngle": "creator credibility + functional workspace transformation",
+      "quality": 82,
+      "novelty": 74,
+      "sourceUrl": "https://universe.beacons.ai/brands/flexispot-deutschland",
+      "observedAt": "2026-12-29",
+      "notes": "Brand creator roster lists Reel date and caption; per-post public metrics unavailable."
+    },
+    {
+      "id": "LIT-SOC-013",
+      "category": "cat-litter",
+      "layer": "creator-ugc",
+      "platform": "YouTube",
+      "market": "Germany",
+      "creator": "Apollo und Cosmo",
+      "format": "two-cat honest product test",
+      "publishedAt": "2026-05-19",
+      "metrics": {
+        "views": 59051,
+        "likes": 1000
+      },
+      "evidence": [
+        "high_engagement",
+        "purchase_intent_proxy"
+      ],
+      "purchaseSignal": "Description contains brand/Amazon purchase path and discount code; no attributed orders",
+      "scene": "German multi-cat household",
+      "angle": "does it really work with two cats?",
+      "composition": "real question → two cats use → feature demonstration → honest conclusion",
+      "marketingAngle": "multi-cat use case and purchase objections",
+      "quality": 90,
+      "novelty": 88,
+      "sourceUrl": "https://www.youtube.com/watch?v=W3H-5zQazbU",
+      "observedAt": "2026-12-29",
+      "notes": "Competitor Petlibro example; do not transfer identification or app claims."
+    },
+    {
+      "id": "LIT-AD-006",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "market": "International brand; Germany delivery/targeting not confirmed",
+      "brand": "Litter-Robot by Whisker",
+      "format": "image ad / smart litter care",
+      "metrics": {
+        "runDaysReported": 43,
+        "firstShown": "2026-06-24",
+        "snapshotDate": "2026-10-05"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "product and maintenance benefit",
+      "angle": "smart litter care",
+      "composition": "benefit headline → product claim → Shop Now",
+      "marketingAngle": "concise outcome-led static creative",
+      "quality": 78,
+      "novelty": 59,
+      "sourceUrl": "https://www.sprites.ai/litter-robot-by-whisker-ads/ad/1421123959883536",
+      "observedAt": "2026-12-29",
+      "notes": "Third-party Meta Ad Library monitor snapshot; competitor claims not transferable."
+    },
+    {
+      "id": "LIT-AD-007",
+      "category": "cat-litter",
+      "layer": "competitor-ad",
+      "platform": "Meta",
+      "market": "International brand; Germany delivery/targeting not confirmed",
+      "brand": "CatGenie",
+      "format": "video ad / mechanism explainer",
+      "metrics": {
+        "runDaysReported": 97,
+        "firstShown": "2026-07-17",
+        "snapshotDate": "2026-10-23"
+      },
+      "evidence": [
+        "purchase_intent_proxy"
+      ],
+      "scene": "product demonstration",
+      "angle": "where does the waste go?",
+      "composition": "plain-language promise → mechanism explanation → Learn More CTA",
+      "marketingAngle": "answer one key buyer question with a visible mechanism",
+      "quality": 84,
+      "novelty": 76,
+      "sourceUrl": "https://www.sprites.ai/catgenie-ads/ad/28407441772202409",
+      "observedAt": "2026-12-29",
+      "notes": "Competitor flushing mechanism is not transferable to KuzmoTec or other brands."
     }
   ],
   "ingestionNotes": [
@@ -914,7 +1173,10 @@
     "新增的社媒案例与广告案例来自公开页面或第三方监测页面；需复核原帖、观察日期和指标口径。第三方播放快照不能当作平台后台数据。",
     "所有新增案例均未标记 conversion_verified；商品级销售数据不归因到单条视频。",
     "每个新素材须有唯一ID、原始来源、采集日期/观察日期、平台、品牌/创作者、创意家族、证据等级和迁移边界。",
-    "创意多样性采用多维指纹和历史冷却机制；推荐时先按当前SKU能力过滤，再做素材家族混搭。"
+    "创意多样性采用多维指纹和历史冷却机制；推荐时先按当前SKU能力过滤，再做素材家族混搭。",
+    "2026-12-29: 三个稳定品类均设置为active并保持平级：makeup-vanity、cat-litter、desk。不得将任务缩窄为单一宠物品牌或SKU。",
+    "新增案例含第三方平台发现页/聚合页指标；记录观察日与已知发布日期，未核实的发布日期留空。高互动、购买意向和素材级转化严格分级。",
+    "化妆桌与桌类案例中的国际创作者内容已标注市场未确认；不得误报为德国本土内容。"
   ],
-  "assetCount": 28
+  "assetCount": 39
 }
